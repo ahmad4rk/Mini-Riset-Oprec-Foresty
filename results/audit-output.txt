@@ -1,0 +1,68 @@
+======================================================================
+Firmware static audit — root: /work/extractions/wr841n(EU)_v11_160325.bin.extracted/120200/squashfs-root
+Files scanned: 482
+Findings: 53
+======================================================================
+
+[default_credential_pattern]  (43 finding(s))
+  - [HIGH  ] linuxrc :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] usr/bin/logger :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] usr/bin/test :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] usr/bin/arping :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] usr/bin/tftp :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] usr/bin/[ :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] usr/sbin/udhcpd :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/cat :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/ping :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/echo :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/msh :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/df :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/sleep :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/date :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/umount :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/kill :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/sh :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/busybox :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/ps :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/mount :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/hostname :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/ln :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/ls :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/true :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/ip :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/chmod :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/rm :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/false :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] bin/login :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/init :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/brctl :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/route :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/reboot :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/udhcpc :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/syslogd :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/ifconfig :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/klogd :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/vconfig :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/insmod :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/getty :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/logread :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/rmmod :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+  - [HIGH  ] sbin/lsmod :: Line matching credential-assignment pattern with a weak/default-looking value (fingerprint 94c8088bcf36, value not disclosed).
+
+[hardcoded_key]  (6 finding(s))
+  - [HIGH  ] usr/bin/dbclient :: File contains an embedded private key block (same key is likely shared across every unit of this firmware image — key material not disclosed).
+  - [HIGH  ] usr/bin/dropbear :: File contains an embedded private key block (same key is likely shared across every unit of this firmware image — key material not disclosed).
+  - [HIGH  ] usr/bin/dropbearkey :: File contains an embedded private key block (same key is likely shared across every unit of this firmware image — key material not disclosed).
+  - [HIGH  ] usr/bin/scp :: File contains an embedded private key block (same key is likely shared across every unit of this firmware image — key material not disclosed).
+  - [HIGH  ] usr/bin/dropbearconvert :: File contains an embedded private key block (same key is likely shared across every unit of this firmware image — key material not disclosed).
+  - [HIGH  ] usr/sbin/dropbearmulti :: File contains an embedded private key block (same key is likely shared across every unit of this firmware image — key material not disclosed).
+
+[credential_file]  (4 finding(s))
+  - [MEDIUM] etc/shadow :: 1 account(s) have a non-empty/non-locked password hash set (hashes not disclosed; fingerprinted only).
+  - [INFO  ] etc/group :: Found group with 18 account entries: root, wheel, bin, daemon, sys, adm, tty, disk, lp, mem, kmem, operator, uucp, dip, utmp, www, nobody, users
+  - [INFO  ] etc/shadow :: Found shadow with 1 account entries: root
+  - [INFO  ] etc/passwd :: Found passwd with 0 account entries: none parsed
+
+Reminder: this tool deliberately does not print raw passwords, hashes, or key material — only fingerprints/counts, per responsible disclosure practice.
+
+JSON report written to /work/vulnerability_report.json
